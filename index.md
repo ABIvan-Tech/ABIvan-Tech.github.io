@@ -55,6 +55,12 @@ Agentic engineering workflows for orchestration, planning, memory, and multi-age
 
 - [GitHub repository](https://github.com/ABIvan-Tech/copilot-agentic-workflows)
 
+### CodexAgents
+
+A Codex adaptation of Copilot Agentic Workflows with separate explorer, worker, reviewer, and verifier roles; optional planner and debugger roles; and ten reusable skills.
+
+- [GitHub repository](https://github.com/ABIvan-Tech/CodexAgents)
+
 ### OpenCode Agentic Workflows
 
 An OpenCode-based workflow foundation with orchestration, planning, review, and verification stages.

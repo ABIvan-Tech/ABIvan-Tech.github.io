@@ -14,6 +14,7 @@ This site is the portfolio of Alex Ivantsov, a Lead Android engineer in Tampere,
 - [FFisher on Google Play](https://play.google.com/store/apps/details?id=fi.s0l.ffisher.android): fishing maps and forecasts for Android.
 - [AIFace on GitHub](https://github.com/ABIvan-Tech/AIFace): multimodal camera and AI project.
 - [Copilot Agentic Workflows on GitHub](https://github.com/ABIvan-Tech/copilot-agentic-workflows): agentic development workflows.
+- [CodexAgents on GitHub](https://github.com/ABIvan-Tech/CodexAgents): Codex adaptation with configurable agent roles and ten reusable workflow and engineering skills.
 - [OpenCode Agentic Workflows on GitHub](https://github.com/ABIvan-Tech/opencode-agentic-workflows): orchestration, planning, review, and verification workflows.
 
 ## Professional profile
