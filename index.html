@@ -126,7 +126,6 @@
     }
 
     .hero {
-      min-height: 720px;
       padding: 38px;
       display: flex;
       flex-direction: column;
@@ -200,125 +199,6 @@
       background: linear-gradient(180deg, rgba(169,213,255,0.22), rgba(111,150,255,0.1));
       border-color: rgba(169,213,255,0.28);
       color: var(--success);
-    }
-
-    .orbits {
-      position: relative;
-      margin-top: 34px;
-      min-height: 240px;
-      border-radius: 24px;
-      background: rgba(255,255,255,0.02);
-      border: 1px solid rgba(255,255,255,0.06);
-      overflow: hidden;
-    }
-
-    .ring {
-      position: absolute;
-      border: 1px solid rgba(169, 213, 255, 0.18);
-      border-radius: 50%;
-      inset: 50% auto auto 50%;
-      transform: translate(-50%, -50%);
-    }
-
-    .ring.r1 { width: 160px; height: 160px; }
-    .ring.r2 { width: 260px; height: 260px; }
-    .ring.r3 { width: 360px; height: 360px; }
-
-    .core,
-    .satellite {
-      position: absolute;
-      border-radius: 50%;
-    }
-
-    .core {
-      left: 50%;
-      top: 50%;
-      width: 24px;
-      height: 24px;
-      transform: translate(-50%, -50%);
-      background:
-        radial-gradient(circle at 35% 35%, #fff4cc 0%, #ffd66b 34%, #ffb347 62%, #ff9b2f 100%);
-      box-shadow:
-        0 0 16px rgba(255, 196, 85, 0.62),
-        0 0 32px rgba(255, 179, 71, 0.34),
-        0 0 58px rgba(255, 153, 47, 0.16);
-      z-index: 2;
-    }
-
-    .core::before {
-      content: "";
-      position: absolute;
-      inset: -14px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(255, 196, 85, 0.32), rgba(255, 179, 71, 0.08) 55%, transparent 72%);
-      opacity: 0.78;
-    }
-
-    .orbit {
-      position: absolute;
-      left: 50%;
-      top: 50%;
-      transform: translate(-50%, -50%);
-      border-radius: 50%;
-      animation-timing-function: linear;
-      animation-iteration-count: infinite;
-      will-change: transform;
-    }
-
-    .orbit-1 {
-      width: 160px;
-      height: 160px;
-      animation-name: orbitClockwise;
-      animation-duration: 16s;
-    }
-
-    .orbit-2 {
-      width: 260px;
-      height: 260px;
-      animation-name: orbitCounterClockwise;
-      animation-duration: 24s;
-    }
-
-    .orbit-3 {
-      width: 360px;
-      height: 360px;
-      animation-name: orbitClockwise;
-      animation-duration: 34s;
-    }
-
-    .satellite {
-      width: 14px;
-      height: 14px;
-      background: radial-gradient(circle at 35% 35%, #dff0ff 0%, #9ac3f0 68%, #6e97c4 100%);
-      top: 50%;
-      right: -7px;
-      transform: translateY(-50%);
-      box-shadow:
-        0 0 10px rgba(154, 195, 240, 0.34);
-    }
-
-    .satellite.s2 {
-      width: 20px;
-      height: 20px;
-      right: -9px;
-      background: radial-gradient(circle at 35% 35%, #eef7ff 0%, #b4d7ff 64%, #7ea8d5 100%);
-    }
-
-    .satellite.s3 {
-      width: 28px;
-      height: 28px;
-      right: -11px;
-      background: radial-gradient(circle at 35% 35%, #dcecff 0%, #8fb8e8 66%, #648ab8 100%);
-    }
-
-    @keyframes orbitClockwise {
-      from { transform: translate(-50%, -50%) rotate(0deg); }
-      to { transform: translate(-50%, -50%) rotate(360deg); }
-    }
-
-    @keyframes orbitCounterClockwise {
-      from { transform: translate(-50%, -50%) rotate(360deg); }
-      to { transform: translate(-50%, -50%) rotate(0deg); }
     }
 
     .hero-footer {
@@ -753,11 +633,6 @@
         grid-template-columns: 1fr;
       }
 
-      .hero {
-        min-height: auto;
-      }
-
-    }
 
     @media (max-width: 720px) {
       .wrap {
@@ -813,21 +688,6 @@
           <div class="cta-row" id="contacts">
             <a class="btn primary" href="https://github.com/ABIvan-Tech/" target="_blank" rel="noreferrer">GitHub</a>
             <a class="btn" href="https://www.linkedin.com/in/alekseiivantsov/" target="_blank" rel="noreferrer">LinkedIn</a>
-          </div>
-          <div class="orbits" aria-hidden="true">
-            <div class="ring r1"></div>
-            <div class="ring r2"></div>
-            <div class="ring r3"></div>
-            <div class="core"></div>
-            <div class="orbit orbit-1">
-              <div class="satellite s1"></div>
-            </div>
-            <div class="orbit orbit-2">
-              <div class="satellite s2"></div>
-            </div>
-            <div class="orbit orbit-3">
-              <div class="satellite s3"></div>
-            </div>
           </div>
         </div>
 
