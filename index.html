@@ -906,6 +906,26 @@
       </div>
 
       <div class="project-grid">
+        <article class="panel project" id="zvec-mcp">
+          <small>AI Tooling / Code Search</small>
+          <div class="project-media poster" aria-hidden="true">
+            <div class="poster-grid"></div>
+            <div class="poster-orb"></div>
+            <div class="poster-chip">Semantic Search</div>
+          </div>
+          <h3>Zvec MCP</h3>
+          <p>Open-source MCP server that lets coding agents find relevant source snippets with natural-language queries. It stores MiniLM embeddings in a local Zvec index and keeps the index current as files change.</p>
+          <ul>
+            <li>Node.js, MCP over stdio, Zvec and Transformers.js</li>
+            <li>400,000 MCP searches on an 18-file fixture at 363 requests/s and 97 ms p95, with zero errors or timeouts</li>
+            <li>In an offline evaluation on 120 Django change-localization queries, reciprocal rank fusion reached 0.503 MRR@10 versus 0.396 for dense search</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/ABIvan-Tech/zvec-mcp" target="_blank" rel="noreferrer">GitHub Repo</a>
+            <a href="https://github.com/ABIvan-Tech/zvec-mcp/tree/v1.1.0/benchmarks/scalable/results" target="_blank" rel="noreferrer">Benchmark Results</a>
+          </div>
+        </article>
+
         <article class="panel project">
           <small>AI / Emotions</small>
           <div class="project-media poster face">

@@ -10,6 +10,7 @@ This site is the portfolio of Alex Ivantsov, a Lead Android engineer in Tampere,
 
 ## Projects
 
+- [Zvec MCP on GitHub](https://github.com/ABIvan-Tech/zvec-mcp): local semantic code search for coding agents, with incremental indexing and published retrieval benchmarks.
 - [FFisher on Google Play](https://play.google.com/store/apps/details?id=fi.s0l.ffisher.android): fishing maps and forecasts for Android.
 - [AIFace on GitHub](https://github.com/ABIvan-Tech/AIFace): multimodal camera and AI project.
 - [Copilot Agentic Workflows on GitHub](https://github.com/ABIvan-Tech/copilot-agentic-workflows): agentic development workflows.

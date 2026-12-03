@@ -25,6 +25,13 @@ Earlier, I led Android engineering and delivery for logistics, mobile services, 
 
 ## Selected projects
 
+### Zvec MCP
+
+Open-source MCP server for semantic code search. It generates MiniLM embeddings locally, stores them in Zvec, and updates the index as source files change. The v1.1.0 report covers sustained MCP load and offline retrieval quality on held-out Django queries.
+
+- [GitHub repository](https://github.com/ABIvan-Tech/zvec-mcp)
+- [Benchmark results](https://github.com/ABIvan-Tech/zvec-mcp/tree/v1.1.0/benchmarks/scalable/results)
+
 ### FFisher
 
 A fishing companion for checking local conditions and planning when and where to fish. The Android app combines maps and forecasts informed by Finnish weather and water data.
