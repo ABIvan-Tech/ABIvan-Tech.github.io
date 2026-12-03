@@ -470,6 +470,23 @@
         linear-gradient(0deg, rgba(4, 7, 13, 0.72), transparent 42%);
     }
 
+    .project-media.chart {
+      display: block;
+      background: #fff;
+      box-shadow: none;
+    }
+
+    .project-media.chart::before {
+      content: none;
+    }
+
+    .project-media.chart img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
     .project-media.shot {
       background-color: rgba(9, 14, 26, 0.9);
       background-size: contain;
@@ -908,11 +925,9 @@
       <div class="project-grid">
         <article class="panel project" id="zvec-mcp">
           <small>AI Tooling / Code Search</small>
-          <div class="project-media poster" aria-hidden="true">
-            <div class="poster-grid"></div>
-            <div class="poster-orb"></div>
-            <div class="poster-chip">Semantic Search</div>
-          </div>
+          <a class="project-media chart" href="./assets/zvec-stdio-concurrency.svg" target="_blank" rel="noreferrer" aria-label="Open full-size MCP benchmark chart">
+            <img src="./assets/zvec-stdio-concurrency.svg" width="720" height="304" alt="MCP throughput and p95 round-trip latency by maximum number of in-flight requests">
+          </a>
           <h3>Zvec MCP</h3>
           <p>Open-source MCP server that lets coding agents find relevant source snippets with natural-language queries. It stores MiniLM embeddings in a local Zvec index and keeps the index current as files change.</p>
           <ul>
