@@ -1,31 +1,109 @@
-# Alex Ivantsov — Portfolio Index
+# Alex Ivantsov — AI Systems & Agentic AI Engineering
 
-This site is the portfolio of Alex Ivantsov, a Lead Android engineer in Tampere, Finland, focused on Kotlin, Jetpack Compose, Kotlin Multiplatform, AI-enabled mobile products, AI Ambassador, and engineering leadership.
+> Staff Software Engineer | AI Systems Engineer · Tampere, Finland. Building reliable, measurable AI systems through LLM applications, MCP, retrieval engineering, multi-agent orchestration, and distributed software architecture.
 
-## Primary pages
+Open to Senior, Staff, Lead, and Principal AI engineering opportunities, international remote collaboration, and B2B contracts.
 
-- [Portfolio homepage](https://abivan-tech.github.io/): visual overview, experience summary, technical skills, and selected projects.
-- [Markdown profile](https://abivan-tech.github.io/index.md): text-first profile, selected experience, projects, and technical skills.
-- [Sitemap](https://abivan-tech.github.io/sitemap.xml): canonical public site URLs.
+## Engineering at a glance
 
-## Projects
+- **1M** synthetic vectors benchmarked in an independent native search experiment.
+- **400K** MCP search operations with real embedding inference in a separate independent load test.
+- **5M+** monthly active users of Orange TV, a commercial product.
+- **26+** years of engineering experience.
 
-- [Zvec MCP on GitHub](https://github.com/ABIvan-Tech/zvec-mcp): local semantic code search for coding agents, with incremental indexing and published retrieval benchmarks.
-- [FFisher on Google Play](https://play.google.com/store/apps/details?id=fi.s0l.ffisher.android): fishing maps and forecasts for Android.
-- [AIFace on GitHub](https://github.com/ABIvan-Tech/AIFace): multimodal camera and AI project.
-- [Copilot Agentic Workflows on GitHub](https://github.com/ABIvan-Tech/copilot-agentic-workflows): agentic development workflows.
-- [CodexAgents on GitHub](https://github.com/ABIvan-Tech/CodexAgents): Codex adaptation with configurable agent roles and ten reusable workflow and engineering skills.
-- [OpenCode Agentic Workflows on GitHub](https://github.com/ABIvan-Tech/opencode-agentic-workflows): orchestration, planning, review, and verification workflows.
+## Featured AI engineering projects
 
-## Professional profile
+Independent projects in retrieval, agent orchestration, persistent memory, and MCP interfaces.
 
-- [GitHub profile](https://github.com/ABIvan-Tech/)
-- [LinkedIn profile](https://www.linkedin.com/in/alekseiivantsov/)
+### Zvec MCP
 
-## Expertise
+An open-source MCP server for local semantic code search. It generates MiniLM embeddings locally, stores them in Zvec, and incrementally indexes changed source files.
 
-AI and LLM integration; AI-enabled mobile products; AI Ambassador, and engineering leadership.
+- Native vector engine: 1 million synthetic 384-dimensional vectors, with 2.152 ms p95 search latency using tuned HNSW.
+- Sustained MCP load: 400,000 stdio search operations with real local embedding inference on a separate 18-file fixture, at 363.2 requests/sec and 97.26 ms p95 round-trip latency, with zero errors and zero timeouts.
+- Offline retrieval quality: on 120 held-out Django change-localization queries, hybrid reciprocal rank fusion (RRF) improved MRR@10 by 27% relative to dense retrieval (0.503 vs 0.396).
+- v1.1.0 provides reproducible benchmarks, automated tests, GitHub Actions CI, and documented limitations for each experiment.
+- [Zvec MCP repository](https://github.com/ABIvan-Tech/zvec-mcp)
+- [v1.1.0 release](https://github.com/ABIvan-Tech/zvec-mcp/releases/tag/v1.1.0)
+- [Benchmark results and limits](https://github.com/ABIvan-Tech/zvec-mcp/blob/v1.1.0/benchmarks/scalable/results/README.md)
 
-Android and Kotlin engineering; Jetpack Compose; Kotlin Multiplatform; modular and offline-first architecture; mobile performance; CI/CD and testing; BLE and NFC; telecom engineering and technical leadership.
+### Hive-Mind Copilot Workflows
 
-The site is a personal portfolio. It does not expose a public API, OAuth service, or MCP server.
+A governed workflow for GitHub Copilot and VS Code with a user-facing orchestrator, structured planning, and specialist agents.
+
+- Planning tracks and readiness gates guide tasks from scoping to implementation and independent verification.
+- Durable project memory and session memory preserve context. Worktrees support isolated execution.
+- [Hive-Mind Copilot repository](https://github.com/ABIvan-Tech/copilot-agentic-workflows)
+
+### Mneme
+
+An MCP server for LLM identity continuity. It persists a self-profile, autobiographical memories, and pinned identity anchors across sessions.
+
+- SQLite stores memories and their metadata. Hybrid recall combines FTS5 lexical search and local embeddings with reciprocal rank fusion (RRF).
+- The memory lifecycle includes temporal decay, access tracking, deduplication, and structured audit logging.
+- [Mneme repository](https://github.com/ABIvan-Tech/Mneme)
+
+### AIFace
+
+A real-time expressive interface driven by a Node.js and TypeScript MCP server.
+
+- The server discovers displays over mDNS and sends Scene DSL updates over WebSocket.
+- A passive Kotlin Multiplatform renderer receives scene state and animates the face.
+- [AIFace repository](https://github.com/ABIvan-Tech/AIFace)
+
+### CodexAgents
+
+An editable adaptation of Hive-Mind Copilot Workflows for Codex, with TOML agent definitions, reusable skills, and delegation instructions.
+
+- The default workflow routes tasks to explorer, worker, reviewer, and verifier roles. Planner and debugger definitions provide optional specialist roles.
+- Configuration is installed manually. Delegation depends on the client, applicable instructions, and session permissions.
+- [CodexAgents repository](https://github.com/ABIvan-Tech/CodexAgents)
+
+### OpenCode Agentic Workflows
+
+An OpenCode supervisor-worker workflow with one user-facing orchestrator and specialist agents for planning, implementation, review, and verification.
+
+- Structured planning and readiness gates precede implementation, multi-model review, and independent verification.
+- A bounded self-improvement scaffold permits low-risk overlays.
+- [OpenCode workflows repository](https://github.com/ABIvan-Tech/opencode-agentic-workflows)
+
+## Professional experience
+
+### Viaccess-Orca
+
+- **AI Ambassador | Applied AI & Agentic Systems** (March 2026 – Present). Official internal role alongside Senior Android Developer responsibilities. Focus areas include AI adoption, AI-assisted engineering, agentic workflows, MCP, LLM integrations, engineering productivity, and knowledge sharing.
+
+- **Senior Android Developer** (March 2022 – Present). Lead Android architecture and development for Orange TV, a commercial product with 5M+ monthly active users. Work spans a 300+ module architecture, Kotlin Multiplatform foundations with MVVM, Ktor, and Koin, and Jetpack Compose UI aligned with a Figma design system. Contributed to a 20% reduction in startup and rendering time and to contextual LLM-assisted product features.
+
+### Earlier roles
+
+- **Pochta Technology — Senior Android Developer / Team Lead** (2020–2022). Led a team working on a logistics app, designed online and offline workflows, and established Android engineering standards.
+- **Velvetech — Senior Android Developer, part-time contract** (2021–2022). Developed core architecture and features for an EV charging app, including NFC and BLE communication across Android devices.
+- **Huawei — Senior Android Developer / Team Lead** (2020). Built and onboarded an Android engineering team and contributed to HMS architecture and client components.
+- **Nokia / Beeline — Telecom engineering leadership** (2004–2020). Led engineering teams delivering and operating large-scale mobile network services.
+
+## Technical skills
+
+- **AI systems** · LLM integration, MCP, local embeddings, dense and lexical retrieval, reciprocal rank fusion, retrieval evaluation, load testing, persistent agent memory, multi-agent orchestration, AI-assisted engineering
+- **Architecture and mobile** · Distributed and client/server systems, modular and offline-first architecture, Kotlin Multiplatform, Android SDK, Jetpack Compose, MVVM, MVI, Clean Architecture, BLE and NFC
+- **Languages and data** · Kotlin, Java, Python, C/C++, SQL, VBA, HTML, CSS, JSON, XML, SQLite, FTS5, Room, SQLDelight, MS SQL, Oracle basics
+- **Networking and libraries** · Ktor, Retrofit, OkHttp, Coroutines and Flow, RxJava, REST, GraphQL, Koin, Hilt/Dagger, Firebase, MotionLayout, Coil and Glide
+- **Delivery and quality** · Git, Gradle, GitHub Actions, GitLab CI, Fastlane, JUnit, Espresso, MockK, Robolectric, Debian, Apache NiFi, CLI workflows and Kepler.gl
+- **Telecom and earlier systems** · GSM, WCDMA, LTE-A, 5G, VoLTE, IoT, Erlang, SIP, Kazoo, network planning and performance analysis, MFC, GDI+, hardware debugging, and Fortran and Assembler migration
+
+## Additional portfolio work
+
+- [Selected mobile and Android projects](https://abivan-tech.github.io/#mobile)
+- [Earlier telecom, scientific, and systems engineering](https://abivan-tech.github.io/#systems)
+- [Education and certifications](https://abivan-tech.github.io/#education)
+
+## Professional contact
+
+- [LinkedIn](https://www.linkedin.com/in/alekseiivantsov/)
+- [GitHub](https://github.com/ABIvan-Tech/)
+
+## Site links
+
+- [Portfolio homepage](https://abivan-tech.github.io/)
+- [Markdown profile](https://abivan-tech.github.io/index.md)
+- [Sitemap](https://abivan-tech.github.io/sitemap.xml)

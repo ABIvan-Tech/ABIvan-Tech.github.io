@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alex Ivantsov | Portfolio</title>
-  <meta name="description" content="Portfolio of Alex Ivantsov: AI-first product engineering, Android development, workflow automation, public GitHub projects and selected systems work.">
-  <meta name="keywords" content="Alex Ivantsov, Aleksei Ivantsov, AI engineer, AI-first engineer, AI-first product engineering, AI developer, AI portfolio, machine learning portfolio, computer vision engineer, agentic workflows, AI workflows, GitHub portfolio, Android developer, Kotlin developer, Jetpack Compose, Kotlin Multiplatform, KMP developer, Koin, Ktor, workflow automation, product engineering, software engineer portfolio, public GitHub projects, AIFace, copilot agentic workflows">
+  <title>Alex Ivantsov | AI Systems &amp; Agentic AI Engineering</title>
+  <meta name="description" content="Staff Software Engineer | AI Systems Engineer in Tampere, Finland. Building reliable, measurable AI systems through LLM applications, MCP, retrieval engineering, multi-agent orchestration, and distributed software architecture.">
   <meta name="author" content="Alex Ivantsov">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2">
   <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=2">
@@ -14,12 +13,12 @@
   <link rel="alternate" type="text/markdown" href="https://abivan-tech.github.io/index.md">
   <link rel="describedby" type="text/plain" href="https://abivan-tech.github.io/llms.txt">
   <link rel="sitemap" type="application/xml" href="https://abivan-tech.github.io/sitemap.xml">
-  <meta property="og:title" content="Alex Ivantsov | AI-First Product Engineering Portfolio">
-  <meta property="og:description" content="AI-first portfolio of Alex Ivantsov featuring public GitHub AI projects, Android product development, workflow automation and engineering depth.">
+  <meta property="og:title" content="Alex Ivantsov | AI Systems &amp; Agentic AI Engineering">
+  <meta property="og:description" content="Staff Software Engineer | AI Systems Engineer in Tampere, Finland. Building reliable, measurable AI systems through LLM applications, MCP, retrieval engineering, multi-agent orchestration, and distributed software architecture.">
   <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Alex Ivantsov | AI-First Product Engineering Portfolio">
-  <meta name="twitter:description" content="AI-first portfolio with Android delivery, agentic workflows, public GitHub projects and engineering depth.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Alex Ivantsov | AI Systems &amp; Agentic AI Engineering">
+  <meta name="twitter:description" content="Staff Software Engineer | AI Systems Engineer in Tampere, Finland. Building reliable, measurable AI systems through LLM applications, MCP, retrieval engineering, multi-agent orchestration, and distributed software architecture.">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BZENSLP5W6"></script>
   <script>
@@ -112,7 +111,7 @@
 
     .layout {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 22px;
     }
 
@@ -126,11 +125,12 @@
     }
 
     .hero {
-      min-height: 720px;
+      min-height: 470px;
       padding: 38px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+      gap: 24px;
+      align-items: center;
       background:
         radial-gradient(circle at top right, rgba(89, 124, 255, 0.18), transparent 32%),
         linear-gradient(180deg, rgba(255,255,255,0.035), rgba(255,255,255,0.01));
@@ -204,8 +204,7 @@
 
     .orbits {
       position: relative;
-      margin-top: 34px;
-      min-height: 240px;
+      min-height: 280px;
       border-radius: 24px;
       background: rgba(255,255,255,0.02);
       border: 1px solid rgba(255,255,255,0.06);
@@ -322,10 +321,10 @@
     }
 
     .hero-footer {
+      grid-column: 1 / -1;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 14px;
-      margin-top: 28px;
     }
 
     .metric {
@@ -746,17 +745,25 @@
     }
 
     @media (max-width: 1180px) {
-      .layout,
-      .summary-grid,
       .project-grid,
       .hero-footer {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
       .hero {
         min-height: auto;
       }
 
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero .orbits {
+        display: none;
+      }
     }
 
     @media (max-width: 720px) {
@@ -769,6 +776,15 @@
       .summary,
       .project {
         padding: 22px;
+      }
+
+      h1 {
+        font-size: clamp(2.4rem, 10vw, 3.5rem);
+      }
+
+      .project-grid,
+      .hero-footer {
+        grid-template-columns: minmax(0, 1fr);
       }
 
       .project-media {
@@ -786,163 +802,188 @@
         row-gap: 8px;
       }
     }
+    .skip-link {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 3;
+      transform: translateY(-200%);
+    }
+
+    .skip-link:focus {
+      transform: none;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .orbits {
+      pointer-events: none;
+    }
+
+    .hero .professional-title {
+      color: var(--text);
+      font-weight: 650;
+    }
+
+    .section-panel {
+      margin-top: 40px;
+    }
+
+    .experience h3 {
+      margin-bottom: 4px;
+    }
+
+    .experience h4 {
+      margin-bottom: 4px;
+    }
+
+    .experience .role-date {
+      margin: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orbits,
+      .orbits * {
+        animation: none !important;
+      }
+    }
+    .header-wrap { padding-bottom: 0; }
+    .main-content { padding-top: 0; padding-bottom: 0; }
+    .footer-wrap { padding-top: 0; }
   </style>
 </head>
 <body>
   <div class="field"></div>
-  <div class="wrap">
+  <div class="wrap header-wrap">
+    <a class="btn primary skip-link" href="#main">Skip to content</a>
     <header class="topbar">
       <div>abIvan.tech</div>
-      <nav>
+      <nav aria-label="Portfolio">
         <a href="#projects">Projects</a>
-        <a href="#summary">Summary</a>
-        <a href="#contacts">Contacts</a>
+        <a href="#experience">Experience</a>
+        <a href="#summary">Skills</a>
+        <a href="#contacts">Contact</a>
       </nav>
     </header>
-
-    <section class="layout">
-      <article class="panel hero">
-        <div>
-          <div class="eyebrow">Portfolio for Alex Ivantsov</div>
-          <h1>AI-first product engineering with Android and systems depth.</h1>
-          <p>
-            I build software with an AI-first mindset across mobile products, developer workflows and domain-heavy systems.
-            The portfolio combines modern Android delivery, public AI-oriented GitHub work, workflow automation,
-            product engineering and a strong foundation in complex technical environments.
-          </p>
-          <div class="cta-row" id="contacts">
-            <a class="btn primary" href="https://github.com/ABIvan-Tech/" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="btn" href="https://www.linkedin.com/in/alekseiivantsov/" target="_blank" rel="noreferrer">LinkedIn</a>
+  </div>
+  <main class="wrap main-content" id="main">
+    <section class="layout" aria-labelledby="headline">
+      <div class="panel hero">
+        <div class="hero-content">
+          <div class="eyebrow">Alex Ivantsov · Tampere, Finland</div>
+          <h1 id="headline">AI Systems &amp; Agentic AI Engineering</h1>
+          <p class="professional-title">Staff Software Engineer | AI Systems Engineer</p>
+          <p>Building reliable, measurable AI systems through LLM applications, MCP, retrieval engineering, multi-agent orchestration, and distributed software architecture.</p>
+          <p>Open to Senior, Staff, Lead, and Principal AI engineering opportunities, international remote collaboration, and B2B contracts.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#projects">Featured AI projects</a>
+            <a class="btn" href="#contacts">Contact</a>
           </div>
-          <div class="orbits" aria-hidden="true">
-            <div class="ring r1"></div>
-            <div class="ring r2"></div>
-            <div class="ring r3"></div>
-            <div class="core"></div>
-            <div class="orbit orbit-1">
-              <div class="satellite s1"></div>
-            </div>
-            <div class="orbit orbit-2">
-              <div class="satellite s2"></div>
-            </div>
-            <div class="orbit orbit-3">
-              <div class="satellite s3"></div>
-            </div>
+        </div>
+
+        <div class="orbits" aria-hidden="true">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <div class="ring r3"></div>
+          <div class="core"></div>
+          <div class="orbit orbit-1">
+            <div class="satellite s1"></div>
+          </div>
+          <div class="orbit orbit-2">
+            <div class="satellite s2"></div>
+          </div>
+          <div class="orbit orbit-3">
+            <div class="satellite s3"></div>
           </div>
         </div>
 
         <div class="hero-footer">
-          <div class="metric">
-            <strong>AI</strong>
-            <span>AI-first product thinking, public GitHub projects, agentic workflows and practical experimentation</span>
-          </div>
-          <div class="metric">
-            <strong>Android</strong>
-            <span>product apps in healthcare, ride sharing, utilities, social aggregation and media</span>
-          </div>
-          <div class="metric">
-            <strong>16+</strong>
-            <span>years in telecom engineering, optimisation, planning and performance analysis</span>
-          </div>
+          <div class="metric"><strong>1M</strong><span>synthetic vectors benchmarked in an independent native search experiment</span></div>
+          <div class="metric"><strong>400K</strong><span>MCP search operations with real embedding inference in a separate independent load test</span></div>
+          <div class="metric"><strong>5M+</strong><span>monthly active users of Orange TV, a commercial product</span></div>
+          <div class="metric"><strong>26+</strong><span>years of engineering experience</span></div>
         </div>
-      </article>
-
-      <aside class="side">
-        <section class="side-panel">
-          <h2>Core Narrative</h2>
-          <p>
-            This portfolio positions AI-first engineering at the front: public AI experiments, agentic workflows,
-            automation, Android product delivery and the ability to work inside complex technical systems.
-          </p>
-          <div class="stack">
-            <div><span>AI</span><span>AI-first product thinking, agentic workflows, computer vision, AI-assisted engineering</span></div>
-            <div><span>Android</span><span>Kotlin, Java, KMP, MVVM, MVI, Jetpack, Compose, Hilt, Dagger 2, Koin</span></div>
-            <div><span>Data & API</span><span>Retrofit, OkHttp, RxJava, Coroutines, Firebase, Room, SQLite, Ktor</span></div>
-            <div><span>Automation</span><span>Python, Java, SQL, VBA, CLI workflows, analytics</span></div>
-            <div><span>Legacy</span><span>C/C++, MFC, GDI+, hardware-oriented and research applications</span></div>
-            <div><span>Telecom</span><span>GSM, WCDMA, LTE-A, 5G, VoLTE, IoT, optimisation and planning, Erlang, SIP, Kazoo</span></div>
-          </div>
-        </section>
-
-        <section class="side-panel">
-          <h2>Selected Roles</h2>
-          <p>
-            AI-first product engineer, Android Developer, QA, Team Leader and Software Developer with experience
-            across product delivery, refactoring, feature ownership, automation and operational tooling.
-          </p>
-        </section>
-
-        <section class="side-panel contacts">
-          <h2>Contact</h2>
-          <p>Open to AI-first product engineering, Android development, workflow automation and selected consulting work through professional channels.</p>
-          <a href="https://github.com/ABIvan-Tech/" target="_blank" rel="noreferrer">github.com/ABIvan-Tech</a><br>
-          <a href="https://www.linkedin.com/in/alekseiivantsov/" target="_blank" rel="noreferrer">linkedin.com/in/alekseiivantsov</a>
-        </section>
-      </aside>
-    </section>
-
-    <section class="summary-grid" id="summary">
-      <article class="summary">
-        <div class="section-tag">Technical Summary</div>
-        <h2>Stack and tools</h2>
-        <ul class="skill-list">
-          <li>AI-first engineering: public GitHub AI projects, agentic workflows, AI-assisted development, computer vision and automation-oriented product thinking</li>
-          <li>Languages: Kotlin, Java, Python, C/C++, VBA for Excel, SQL, HTML, CSS, JSON, XML</li>
-          <li>Mobile: Android SDK, Kotlin Multiplatform (KMP), MVVM, MVI, Jetpack, Compose, Hilt, Dagger 2, Koin, MotionLayout, Firebase, Room, Coil, Glide</li>
-          <li>Networking and data: Retrofit, OkHttp, Ktor, RxJava, Coroutines, REST API integration, SQLite, MS SQL, Oracle basics</li>
-          <li>Dev and ops: Git, Debian, Apache NiFi, CLI workflows, geospatial analytics via Kepler.gl</li>
-          <li>Desktop and systems: MFC, GDI+, client/server architecture, hardware debugging, legacy migration from Fortran and Assembler</li>
-        </ul>
-      </article>
-
-      <article class="summary career">
-        <div class="section-tag">Background</div>
-        <h2>Education and domain experience</h2>
-        <ul>
-          <li><strong>Siberian Federal University</strong> — Electrical Engineering and Telecommunications</li>
-          <li><strong>Recent AI certifications (2026)</strong> — Anthropic Academy: Introduction to agent skills</li>
-          <li><strong>Recent AI certifications (2026)</strong> — Anthropic Education: AI Fluency: Framework &amp; Foundations</li>
-          <li><strong>Recent AI certifications (2026)</strong> — NGI Academy: AI Literacy based on Anthropic materials</li>
-          <li><strong>Recent AI certifications (2026)</strong> — Anthropic: Claude Code in Action</li>
-          <li><strong>Earlier study</strong> — Udacity Android courses, DataCamp, Microsoft Python and AI certificates</li>
-          <li><strong>Telecom domain</strong> — consultancy, project management, strategic planning, network evolution and performance analysis</li>
-          <li><strong>Languages</strong> — Russian (native), English (B1), French (A1)</li>
-        </ul>
-      </article>
-    </section>
-
-    <section id="projects">
-      <div class="projects-header">
-        <div>
-          <div class="section-tag">Selected Projects</div>
-          <h2 class="projects-title">Selected work across AI, Android and complex software systems</h2>
-        </div>
-        <p>
-          A curated mix of public AI work, Android product delivery and domain-heavy engineering projects that reflects both current focus and long-term technical depth.
-        </p>
       </div>
+    </section>
 
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="projects-header">
+        <h2 class="projects-title" id="projects-heading">Featured AI engineering projects</h2>
+        <p>Independent projects in retrieval, agent orchestration, persistent memory, and MCP interfaces.</p>
+      </div>
       <div class="project-grid">
         <article class="panel project" id="zvec-mcp">
-          <small>AI Tooling / Code Search</small>
+          <small>Retrieval engineering / MCP</small>
           <a class="project-media chart" href="./assets/zvec-stdio-concurrency.svg" target="_blank" rel="noreferrer" aria-label="Open full-size MCP benchmark chart">
             <img src="./assets/zvec-stdio-concurrency.svg" width="720" height="304" alt="MCP throughput and p95 round-trip latency by maximum number of in-flight requests">
           </a>
           <h3>Zvec MCP</h3>
-          <p>Open-source MCP server that lets coding agents find relevant source snippets with natural-language queries. It stores MiniLM embeddings in a local Zvec index and keeps the index current as files change.</p>
+          <p>An open-source MCP server for local semantic code search. It generates MiniLM embeddings locally, stores them in Zvec, and incrementally indexes changed source files.</p>
           <ul>
-            <li>Node.js, MCP over stdio, Zvec and Transformers.js</li>
-            <li>400,000 MCP searches on an 18-file fixture at 363 requests/s and 97 ms p95, with zero errors or timeouts</li>
-            <li>In an offline evaluation on 120 Django change-localization queries, reciprocal rank fusion reached 0.503 MRR@10 versus 0.396 for dense search</li>
+            <li>Native vector engine: 1 million synthetic 384-dimensional vectors, with 2.152 ms p95 search latency using tuned HNSW.</li>
+            <li>Sustained MCP load: 400,000 stdio search operations with real local embedding inference on a separate 18-file fixture, at 363.2 requests/sec and 97.26 ms p95 round-trip latency, with zero errors and zero timeouts.</li>
+            <li>Offline retrieval quality: on 120 held-out Django change-localization queries, hybrid reciprocal rank fusion (RRF) improved MRR@10 by 27% relative to dense retrieval (0.503 vs 0.396).</li>
+            <li>v1.1.0 provides reproducible benchmarks, automated tests, GitHub Actions CI, and documented limitations for each experiment.</li>
           </ul>
           <div class="project-links">
-            <a href="https://github.com/ABIvan-Tech/zvec-mcp" target="_blank" rel="noreferrer">GitHub Repo</a>
-            <a href="https://github.com/ABIvan-Tech/zvec-mcp/tree/v1.1.0/benchmarks/scalable/results" target="_blank" rel="noreferrer">Benchmark Results</a>
+            <a href="https://github.com/ABIvan-Tech/zvec-mcp" target="_blank" rel="noreferrer">Zvec MCP repository</a>
+            <a href="https://github.com/ABIvan-Tech/zvec-mcp/releases/tag/v1.1.0" target="_blank" rel="noreferrer">v1.1.0 release</a>
+            <a href="https://github.com/ABIvan-Tech/zvec-mcp/blob/v1.1.0/benchmarks/scalable/results/README.md" target="_blank" rel="noreferrer">Benchmark results and limits</a>
           </div>
         </article>
 
         <article class="panel project">
-          <small>AI / Emotions</small>
+          <small>Multi-agent orchestration</small>
+          <div class="project-media poster workflow">
+            <div class="poster-grid"></div>
+            <div class="flow-line one"></div>
+            <div class="flow-line two"></div>
+            <div class="flow-node a"></div>
+            <div class="flow-node b"></div>
+            <div class="flow-node c"></div>
+            <div class="flow-node d"></div>
+            <div class="flow-node e"></div>
+            <div class="poster-chip">Agentic Workflows</div>
+          </div>
+          <h3>Hive-Mind Copilot Workflows</h3>
+          <p>A governed workflow for GitHub Copilot and VS Code with a user-facing orchestrator, structured planning, and specialist agents.</p>
+          <ul>
+            <li>Planning tracks and readiness gates guide tasks from scoping to implementation and independent verification.</li>
+            <li>Durable project memory and session memory preserve context. Worktrees support isolated execution.</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/ABIvan-Tech/copilot-agentic-workflows" target="_blank" rel="noreferrer">Hive-Mind Copilot repository</a>
+          </div>
+        </article>
+
+        <article class="panel project">
+          <small>Persistent agent memory / MCP</small>
+          <div class="project-media poster" aria-hidden="true">
+            <div class="poster-grid"></div>
+            <div class="poster-orb"></div>
+            <div class="poster-chip">Mneme</div>
+          </div>
+          <h3>Mneme</h3>
+          <p>An MCP server for LLM identity continuity. It persists a self-profile, autobiographical memories, and pinned identity anchors across sessions.</p>
+          <ul>
+            <li>SQLite stores memories and their metadata. Hybrid recall combines FTS5 lexical search and local embeddings with reciprocal rank fusion (RRF).</li>
+            <li>The memory lifecycle includes temporal decay, access tracking, deduplication, and structured audit logging.</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/ABIvan-Tech/Mneme" target="_blank" rel="noreferrer">Mneme repository</a>
+          </div>
+        </article>
+
+        <article class="panel project">
+          <small>Agent interface / MCP</small>
           <div class="project-media poster face">
             <div class="poster-chip">AI Emotions</div>
             <div class="face-card">
@@ -956,69 +997,36 @@
             </div>
           </div>
           <h3>AIFace</h3>
-          <p>A public project in the field of AI-emotions, focused on real-time interaction, presented as a visual product on GitHub.</p>
+          <p>A real-time expressive interface driven by a Node.js and TypeScript MCP server.</p>
           <ul>
-            <li>Public repository under the ABIvan-Tech GitHub profile</li>
-            <li>Strengthens the current AI-facing part of the portfolio with a concrete visual concept</li>
-            <li>Useful as a public engineering artifact alongside commercial delivery work</li>
+            <li>The server discovers displays over mDNS and sends Scene DSL updates over WebSocket.</li>
+            <li>A passive Kotlin Multiplatform renderer receives scene state and animates the face.</li>
           </ul>
           <div class="project-links">
-            <a href="https://github.com/ABIvan-Tech/AIFace" target="_blank" rel="noreferrer">GitHub Repo</a>
-          </div>
-        </article>
-
-        <article class="panel project">
-          <small>AI Tooling / Workflows</small>
-          <div class="project-media poster workflow">
-            <div class="poster-grid"></div>
-            <div class="flow-line one"></div>
-            <div class="flow-line two"></div>
-            <div class="flow-node a"></div>
-            <div class="flow-node b"></div>
-            <div class="flow-node c"></div>
-            <div class="flow-node d"></div>
-            <div class="flow-node e"></div>
-            <div class="poster-chip">Agentic Workflows</div>
-          </div>
-          <h3>Copilot Agentic Workflows</h3>
-          <p>Production-oriented GitHub Copilot and VS Code agent workflow built around a Hive-Mind model for orchestration, planning, memory and multi-agent execution.</p>
-          <ul>
-            <li>Shared project memory, semantic loading and completion-gate knowledge preservation</li>
-            <li>Orchestrator, planner, coder, reviewer, debugger and multi-reviewer agent contracts</li>
-            <li>Focus on practical agentic workflows, developer productivity and production-ready AI collaboration</li>
-          </ul>
-          <div class="project-links">
-            <a href="https://github.com/ABIvan-Tech/copilot-agentic-workflows" target="_blank" rel="noreferrer">GitHub Repo</a>
+            <a href="https://github.com/ABIvan-Tech/AIFace" target="_blank" rel="noreferrer">AIFace repository</a>
           </div>
         </article>
 
         <article class="panel project" id="codex-agents">
-          <small>AI Tooling / Workflows</small>
-          <div class="project-media poster workflow">
+          <small>Codex agent configuration</small>
+          <div class="project-media poster" aria-hidden="true">
             <div class="poster-grid"></div>
-            <div class="flow-line one"></div>
-            <div class="flow-line two"></div>
-            <div class="flow-node a"></div>
-            <div class="flow-node b"></div>
-            <div class="flow-node c"></div>
-            <div class="flow-node d"></div>
-            <div class="flow-node e"></div>
+            <div class="poster-orb"></div>
             <div class="poster-chip">CodexAgents</div>
           </div>
           <h3>CodexAgents</h3>
-          <p>A Codex adaptation of Copilot Agentic Workflows, packaged as editable agent definitions and reusable skills for delegated coding tasks.</p>
+          <p>An editable adaptation of Hive-Mind Copilot Workflows for Codex, with TOML agent definitions, reusable skills, and delegation instructions.</p>
           <ul>
-            <li>Four core roles: explorer, worker, reviewer, and verifier; optional planner and debugger</li>
-            <li>Ten workflow and engineering skills adapted for Codex</li>
-            <li>Versioned TOML agent definitions and AGENTS.md guidance for manual adoption</li>
+            <li>The default workflow routes tasks to explorer, worker, reviewer, and verifier roles. Planner and debugger definitions provide optional specialist roles.</li>
+            <li>Configuration is installed manually. Delegation depends on the client, applicable instructions, and session permissions.</li>
           </ul>
           <div class="project-links">
-            <a href="https://github.com/ABIvan-Tech/CodexAgents" target="_blank" rel="noreferrer">GitHub Repo</a>
+            <a href="https://github.com/ABIvan-Tech/CodexAgents" target="_blank" rel="noreferrer">CodexAgents repository</a>
           </div>
         </article>
 
         <article class="panel project">
-          <small>AI Tooling / Workflows</small>
+          <small>Multi-agent orchestration</small>
           <div class="project-media poster workflow">
             <div class="poster-grid"></div>
             <div class="flow-line one"></div>
@@ -1031,17 +1039,53 @@
             <div class="poster-chip">OpenCode Workflows</div>
           </div>
           <h3>OpenCode Agentic Workflows</h3>
-          <p>OpenCode-based multi-agent engineering foundation that turns agentic coding into a structured workflow with orchestration, planning, review and verification.</p>
+          <p>An OpenCode supervisor-worker workflow with one user-facing orchestrator and specialist agents for planning, implementation, review, and verification.</p>
           <ul>
-            <li>Orchestrator-led control plane with planner, coder, reviewer and verifier roles</li>
-            <li>Planning tracks, readiness gates and reusable skills for practical delivery</li>
-            <li>Adaptable template for building serious agentic engineering systems beyond prompt packs</li>
+            <li>Structured planning and readiness gates precede implementation, multi-model review, and independent verification.</li>
+            <li>A bounded self-improvement scaffold permits low-risk overlays.</li>
           </ul>
           <div class="project-links">
-            <a href="https://github.com/ABIvan-Tech/opencode-agentic-workflows" target="_blank" rel="noreferrer">GitHub Repo</a>
+            <a href="https://github.com/ABIvan-Tech/opencode-agentic-workflows" target="_blank" rel="noreferrer">OpenCode workflows repository</a>
           </div>
         </article>
+      </div>
+    </section>
 
+    <section class="summary section-panel experience" id="experience">
+      <h2>Professional experience</h2>
+      <h3>Viaccess-Orca</h3>
+      <h4>AI Ambassador | Applied AI &amp; Agentic Systems</h4>
+      <p class="role-date">March 2026 – Present</p>
+      <p>Official internal role alongside Senior Android Developer responsibilities. Focus areas include AI adoption, AI-assisted engineering, agentic workflows, MCP, LLM integrations, engineering productivity, and knowledge sharing.</p>
+      <h4>Senior Android Developer</h4>
+      <p class="role-date">March 2022 – Present</p>
+      <p>Lead Android architecture and development for Orange TV, a commercial product with 5M+ monthly active users. Work spans a 300+ module architecture, Kotlin Multiplatform foundations with MVVM, Ktor, and Koin, and Jetpack Compose UI aligned with a Figma design system. Contributed to a 20% reduction in startup and rendering time and to contextual LLM-assisted product features.</p>
+      <h3>Earlier roles</h3>
+      <ul class="skill-list">
+        <li><strong>Pochta Technology — Senior Android Developer / Team Lead</strong> (2020–2022). Led a team working on a logistics app, designed online and offline workflows, and established Android engineering standards.</li>
+        <li><strong>Velvetech — Senior Android Developer, part-time contract</strong> (2021–2022). Developed core architecture and features for an EV charging app, including NFC and BLE communication across Android devices.</li>
+        <li><strong>Huawei — Senior Android Developer / Team Lead</strong> (2020). Built and onboarded an Android engineering team and contributed to HMS architecture and client components.</li>
+        <li><strong>Nokia / Beeline — Telecom engineering leadership</strong> (2004–2020). Led engineering teams delivering and operating large-scale mobile network services.</li>
+      </ul>
+    </section>
+
+    <section class="summary section-panel" id="summary">
+      <h2>Technical skills</h2>
+      <ul class="skill-list">
+        <li><strong>AI systems</strong> · LLM integration, MCP, local embeddings, dense and lexical retrieval, reciprocal rank fusion, retrieval evaluation, load testing, persistent agent memory, multi-agent orchestration, AI-assisted engineering</li>
+        <li><strong>Architecture and mobile</strong> · Distributed and client/server systems, modular and offline-first architecture, Kotlin Multiplatform, Android SDK, Jetpack Compose, MVVM, MVI, Clean Architecture, BLE and NFC</li>
+        <li><strong>Languages and data</strong> · Kotlin, Java, Python, C/C++, SQL, VBA, HTML, CSS, JSON, XML, SQLite, FTS5, Room, SQLDelight, MS SQL, Oracle basics</li>
+        <li><strong>Networking and libraries</strong> · Ktor, Retrofit, OkHttp, Coroutines and Flow, RxJava, REST, GraphQL, Koin, Hilt/Dagger, Firebase, MotionLayout, Coil and Glide</li>
+        <li><strong>Delivery and quality</strong> · Git, Gradle, GitHub Actions, GitLab CI, Fastlane, JUnit, Espresso, MockK, Robolectric, Debian, Apache NiFi, CLI workflows and Kepler.gl</li>
+        <li><strong>Telecom and earlier systems</strong> · GSM, WCDMA, LTE-A, 5G, VoLTE, IoT, Erlang, SIP, Kazoo, network planning and performance analysis, MFC, GDI+, hardware debugging, and Fortran and Assembler migration</li>
+      </ul>
+    </section>
+
+    <section id="mobile" aria-labelledby="mobile-heading">
+      <div class="projects-header">
+        <h2 class="projects-title" id="mobile-heading">Selected mobile and Android projects</h2>
+      </div>
+      <div class="project-grid">
         <article class="panel project">
           <small>Fishing / Android</small>
           <div class="project-media poster ffisher">
@@ -1137,9 +1181,6 @@
             <li>Firebase Authentication, Firestore, Realtime Database, Storage, Messaging and Analytics</li>
             <li>Room database, Coil, MotionLayout and full UI and feature implementation</li>
           </ul>
-          <div class="project-links">
-            <a href="https://play.google.com/store/apps/details?id=com.ivfrussia" target="_blank" rel="noreferrer">Google Play</a>
-          </div>
         </article>
 
         <article class="panel project">
@@ -1152,9 +1193,6 @@
             <li>Social sign-in, Crashlytics, Firebase analytics and material redesign</li>
             <li>Code review, refactoring, backend collaboration, QA and team leadership responsibilities</li>
           </ul>
-          <div class="project-links">
-            <a href="https://play.google.com/store/apps/details?id=club.bambilla.release" target="_blank" rel="noreferrer">Google Play</a>
-          </div>
         </article>
 
         <article class="panel project">
@@ -1209,9 +1247,6 @@
             <li>Java and DayDream implementation</li>
             <li>Focused on data-driven visual presentation of live public activity</li>
           </ul>
-          <div class="project-links">
-            <a href="https://play.google.com/store/apps/details?id=com.s0l.tweetpulse" target="_blank" rel="noreferrer">Google Play</a>
-          </div>
         </article>
 
         <article class="panel project">
@@ -1225,7 +1260,15 @@
             <li>Based on Justin Windle's "Equations for organic motion"</li>
           </ul>
         </article>
+      </div>
+    </section>
 
+    <section id="systems" aria-labelledby="systems-heading">
+      <div class="projects-header">
+        <h2 class="projects-title" id="systems-heading">Earlier telecom, scientific, and systems engineering</h2>
+        <p>Telecom work included network planning, optimisation, performance analysis, and engineering leadership for large-scale mobile networks.</p>
+      </div>
+      <div class="project-grid">
         <article class="panel project">
           <small>Scientific Software / Windows</small>
           <div class="project-media shot" style="--bg-image: url('./assets/odt-images/1east_main.PNG');"><div class="frame"></div></div>
@@ -1270,12 +1313,32 @@
       </div>
     </section>
 
-    <p class="footer-note">
-      Additional background includes telecom consulting, network analysis, workflow automation and long-term experience in complex technical environments.
-    </p>
-    <p class="footer-note">
+    <section class="summary career section-panel" id="education">
+      <h2>Education and certifications</h2>
+      <ul>
+        <li><strong>Siberian Federal University</strong> — BSc in Electrical Engineering and Telecommunications</li>
+        <li><strong>Recent AI certifications (2026)</strong> — Anthropic Academy: Introduction to agent skills</li>
+        <li><strong>Recent AI certifications (2026)</strong> — Anthropic Education: AI Fluency: Framework &amp; Foundations</li>
+        <li><strong>Recent AI certifications (2026)</strong> — NGI Academy: AI Literacy based on Anthropic materials</li>
+        <li><strong>Recent AI certifications (2026)</strong> — Anthropic: Claude Code in Action</li>
+        <li><strong>Earlier study</strong> — Udacity Android courses, DataCamp, Microsoft Python and AI certificates</li>
+        <li><strong>Languages</strong> — Russian (native), English (professional working proficiency), French (A1)</li>
+      </ul>
+    </section>
+
+    <section class="summary contacts section-panel" id="contacts">
+      <h2>Professional contact</h2>
+      <div class="cta-row">
+        <a class="btn primary" href="https://www.linkedin.com/in/alekseiivantsov/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="btn" href="https://github.com/ABIvan-Tech/" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="wrap footer-wrap">
+    <footer class="footer-note">
       <a href="/index.md">Markdown profile</a> · <a href="/llms.txt">AI-readable site index</a>
-    </p>
+    </footer>
   </div>
 </body>
 </html>
