@@ -18,6 +18,16 @@ Open to Senior, Staff, Lead, and Principal AI engineering opportunities, interna
 
 Independent projects in retrieval, agent orchestration, persistent memory, speech synthesis, and MCP interfaces.
 
+### RuVoice
+
+An open-source text-to-speech system for Russian narration and multi-voice dialogue on Apple Silicon.
+
+- A Python preprocessing pipeline restores ё, expands numbers and dates, and resolves word stress with Silero Stress and a custom pronunciation dictionary.
+- A Tauri desktop editor maps speaker roles to voices. Qwen3-TTS and Chatterbox run locally through MLX.
+- A stdio MCP server exposes preprocessing, synthesis jobs, and exports through a local daemon. Ren’Py export includes audio clips, SRT subtitles, and manifests.
+- [RuVoice repository](https://github.com/ABIvan-Tech/RuVoice)
+- [macOS release v0.1.0](https://github.com/ABIvan-Tech/RuVoice/releases/tag/v0.1.0)
+
 ### Zvec MCP
 
 An open-source MCP server for local semantic code search. It generates MiniLM embeddings locally, stores them in Zvec, and incrementally indexes changed source files.
@@ -69,17 +79,6 @@ An OpenCode supervisor-worker workflow with one user-facing orchestrator and spe
 - Structured planning and readiness gates precede implementation, multi-model review, and independent verification.
 - A bounded self-improvement scaffold permits low-risk overlays.
 - [OpenCode workflows repository](https://github.com/ABIvan-Tech/opencode-agentic-workflows)
-
-### RuVoice
-
-An open-source text-to-speech system for Russian narration and multi-voice dialogue on Apple Silicon.
-
-- A Python preprocessing pipeline restores ё, expands numbers and dates, and resolves word stress with Silero Stress and a custom pronunciation dictionary.
-- A Tauri desktop editor maps speaker roles to voices. Qwen3-TTS and Chatterbox run locally through MLX.
-- A stdio MCP server exposes preprocessing, synthesis jobs, and exports through a local daemon. Ren’Py export includes audio clips, SRT subtitles, and manifests.
-- [RuVoice repository](https://github.com/ABIvan-Tech/RuVoice)
-- [macOS release v0.1.0](https://github.com/ABIvan-Tech/RuVoice/releases/tag/v0.1.0)
-
 
 ## Professional experience
 
