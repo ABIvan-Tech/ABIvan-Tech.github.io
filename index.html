@@ -917,7 +917,7 @@
     <section id="projects" aria-labelledby="projects-heading">
       <div class="projects-header">
         <h2 class="projects-title" id="projects-heading">Featured AI engineering projects</h2>
-        <p>Independent projects in retrieval, agent orchestration, persistent memory, and MCP interfaces.</p>
+        <p>Independent projects in retrieval, agent orchestration, persistent memory, speech synthesis, and MCP interfaces.</p>
       </div>
       <div class="project-grid">
         <article class="panel project" id="zvec-mcp">
@@ -1046,6 +1046,26 @@
           </ul>
           <div class="project-links">
             <a href="https://github.com/ABIvan-Tech/opencode-agentic-workflows" target="_blank" rel="noreferrer">OpenCode workflows repository</a>
+          </div>
+        </article>
+
+        <article class="panel project" id="ruvoice">
+          <small>Speech synthesis / MCP</small>
+          <div class="project-media poster" aria-hidden="true">
+            <div class="poster-grid"></div>
+            <div class="poster-orb"></div>
+            <div class="poster-chip">RuVoice</div>
+          </div>
+          <h3>RuVoice</h3>
+          <p>An open-source text-to-speech system for Russian narration and multi-voice dialogue on Apple Silicon.</p>
+          <ul>
+            <li>A Python preprocessing pipeline restores ё, expands numbers and dates, and resolves word stress with Silero Stress and a custom pronunciation dictionary.</li>
+            <li>A Tauri desktop editor maps speaker roles to voices. Qwen3-TTS and Chatterbox run locally through MLX.</li>
+            <li>A stdio MCP server exposes preprocessing, synthesis jobs, and exports through a local daemon. Ren’Py export includes audio clips, SRT subtitles, and manifests.</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/ABIvan-Tech/RuVoice" target="_blank" rel="noreferrer">RuVoice repository</a>
+            <a href="https://github.com/ABIvan-Tech/RuVoice/releases/tag/v0.1.0" target="_blank" rel="noreferrer">macOS release v0.1.0</a>
           </div>
         </article>
       </div>
